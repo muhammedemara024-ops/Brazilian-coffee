@@ -1,0 +1,165 @@
+[
+  {
+    "id": 1,
+    "name": "Heart Cappuccino",
+    "price": 5.50,
+    "images": [
+      "assets/images/products/closeup-shot-cup-cappuccino-with-beautiful-coffee-art.jpg"
+    ],
+    "description": "A beautiful heart-shaped cappuccino art, crafted with precision and love. Perfect for coffee lovers who appreciate the art in their cup.",
+    "stock": 50,
+    "category": "hot",
+    "rating": 4.8,
+    "featured": true,
+    "badge": "Best Seller"
+  },
+  {
+    "id": 2,
+    "name": "Classic Espresso",
+    "price": 4.25,
+    "images": [
+      "assets/images/products/Rectangle 11.png"
+    ],
+    "description": "Rich and bold espresso shot, the foundation of all great coffee drinks. Intense flavor with a smooth finish.",
+    "stock": 100,
+    "category": "hot",
+    "rating": 4.5,
+    "featured": false
+  },
+  {
+    "id": 3,
+    "name": "Latte Art Special",
+    "price": 6.00,
+    "images": [
+      "assets/images/products/Rectangle 9.png"
+    ],
+    "description": "Expertly crafted latte art with perfectly steamed milk. A visual and taste masterpiece.",
+    "stock": 75,
+    "category": "hot",
+    "rating": 4.9,
+    "featured": true,
+    "badge": "Popular"
+  },
+  {
+    "id": 4,
+    "name": "Iced Coffee Reflection",
+    "price": 5.75,
+    "images": [
+      "assets/images/products/pexels-nguy-n-ti-n-th-nh-2150376175-32855267.jpg"
+    ],
+    "description": "Refreshing iced coffee with perfect clarity. Smooth, cold, and incredibly refreshing on hot days.",
+    "stock": 60,
+    "category": "cold",
+    "rating": 4.6,
+    "featured": false
+  },
+  {
+    "id": 5,
+    "name": "Aerial Latte Art",
+    "price": 7.50,
+    "images": [
+      "assets/images/products/aerial-view-latte-art.jpg"
+    ],
+    "description": "Stunning aerial view of latte art creation. Premium quality beans with artistic presentation.",
+    "stock": 40,
+    "category": "hot",
+    "rating": 4.7,
+    "featured": true,
+    "badge": "Premium"
+  },
+  {
+    "id": 6,
+    "name": "Caramel Latte",
+    "price": 6.75,
+    "images": [
+      "assets/images/products/caramel-latte-with-chocolade-table.jpg"
+    ],
+    "description": "Indulgent caramel latte with chocolate accents. Sweet, creamy, and absolutely delicious.",
+    "stock": 55,
+    "category": "hot",
+    "rating": 4.8,
+    "featured": false,
+    "badge": "Sweet"
+  },
+  {
+    "id": 7,
+    "name": "Steaming Espresso",
+    "price": 4.50,
+    "images": [
+      "assets/images/products/steaming-espresso-cup-grey-background-closeup.jpg"
+    ],
+    "description": "Freshly steaming espresso cup on grey background. Pure coffee essence captured at its peak.",
+    "stock": 90,
+    "category": "hot",
+    "rating": 4.4,
+    "featured": false
+  },
+  {
+    "id": 8,
+    "name": "Coffee with Cookies",
+    "price": 8.00,
+    "images": [
+      "assets/images/products/top-view-cup-cappuccino-with-cookies-book-table.jpg"
+    ],
+    "description": "Perfect pairing of cappuccino with cookies and a good book. The ultimate coffee break experience.",
+    "stock": 45,
+    "category": "hot",
+    "rating": 4.9,
+    "featured": true,
+    "badge": "Featured"
+  },
+  {
+    "id": 9,
+    "name": "Side View Latte",
+    "price": 5.25,
+    "images": [
+      "assets/images/products/side-view-latte-macchiato-coffee-glass-wooden-table.jpg"
+    ],
+    "description": "Beautiful side view of latte macchiato in glass. Layered perfection you can see.",
+    "stock": 65,
+    "category": "hot",
+    "rating": 4.6,
+    "featured": false
+  },
+  {
+    "id": 10,
+    "name": "Cup with Heart",
+    "price": 6.25,
+    "images": [
+      "assets/images/products/cup-cappuccino-with-heart-it-table.jpg"
+    ],
+    "description": "Heart-shaped cappuccino art on table. Made with love, served with passion.",
+    "stock": 50,
+    "category": "hot",
+    "rating": 4.7,
+    "featured": false,
+    "badge": "Romantic"
+  },
+  {
+    "id": 11,
+    "name": "Iced Coffee Glass",
+    "price": 5.50,
+    "images": [
+      "assets/images/products/709k-ice-coffee-2546041_1920.jpg"
+    ],
+    "description": "Refreshing iced coffee served in elegant glass. Perfect for warm weather enjoyment.",
+    "stock": 70,
+    "category": "cold",
+    "rating": 4.5,
+    "featured": false
+  },
+  {
+    "id": 12,
+    "name": "Organic Beans",
+    "price": 18.00,
+    "images": [
+      "assets/images/products/organic-coffee-beans-still-life.jpg"
+    ],
+    "description": "Premium organic coffee beans, ethically sourced. Perfect for home brewing enthusiasts.",
+    "stock": 200,
+    "category": "beans",
+    "rating": 5.0,
+    "featured": true,
+    "badge": "Organic"
+  }
+]

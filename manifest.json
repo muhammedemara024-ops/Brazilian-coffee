@@ -1,0 +1,21 @@
+{
+  "name": "Brazilian Coffee",
+  "short_name": "Brazilian Coffee",
+  "description": "Premium artisanal Brazilian coffee. Ethically sourced, expertly roasted.",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#FFF8E7",
+  "theme_color": "#6f4e37",
+  "icons": [
+    {
+      "src": "assets/images/coffee_image.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/images/coffee_image.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

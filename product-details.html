@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details - Brazilian Coffee | Premium Artisanal Coffee</title>
+    <meta name="description" content="View detailed information about our premium artisanal Brazilian coffee products.">
+    <meta name="keywords" content="Brazilian coffee details, coffee product, artisanal coffee, premium coffee">
+    <meta property="og:title" content="Product Details - Brazilian Coffee">
+    <meta property="og:description" content="View detailed information about our premium artisanal Brazilian coffee products.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://braziliancoffee.com/product-details.html">
+    <meta property="og:image" content="https://braziliancoffee.com/assets/images/coffee_image.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Product Details - Brazilian Coffee">
+    <meta name="twitter:description" content="View detailed information about our premium artisanal Brazilian coffee products.">
+    <link rel="canonical" href="https://braziliancoffee.com/product-details.html">
+    <meta name="robots" content="index, follow">
+    <link rel="icon" type="image/png" href="assets/images/coffee_image.png">
+    <link rel="apple-touch-icon" href="assets/images/coffee_image.png">
+    <link rel="manifest" href="manifest.json">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="assets/js/tailwind-config.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border-width: 0;
+        }
+        .focus:not-sr-only {
+            position: static;
+            width: auto;
+            height: auto;
+            padding: inherit;
+            margin: inherit;
+            overflow: visible;
+            clip: auto;
+            white-space: normal;
+        }
+    </style>
+</head>
+<body class="bg-cream text-coffee-800 dark:bg-zinc-900 dark:text-gray-100 transition-colors duration-300 font-sans">
+  <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 bg-coffee-600 text-white px-4 py-2 rounded z-[100]">Skip to main content</a>
+  <div id="navbar-placeholder"></div>
+  <main id="main-content">
+    
+    <!-- Product Details Content -->
+    <div class="container mx-auto px-6 py-12">
+        <div class="prouct flex flex-col lg:flex-row gap-12 bg-white dark:bg-zinc-800 p-8 rounded-2xl shadow-lg border border-gray-100 dark:border-zinc-700">
+            
+            <!-- Images Section -->
+            <div class="lg:w-1/2 flex gap-4">
+                <div class="sub-images flex flex-col gap-4 w-20">
+                    <!-- Thumbnails loaded by JS -->
+                </div>
+                <div class="main-image flex-1 bg-gray-50 dark:bg-zinc-700 rounded-xl overflow-hidden flex items-center justify-center relative min-h-[400px]">
+                    <!-- Main Image loaded by JS -->
+                     <div class="animate-pulse w-full h-full bg-gray-200 dark:bg-zinc-600"></div>
+                </div>
+            </div>
+
+            <!-- Details Section -->
+            <div class="lg:w-1/2 details space-y-6">
+                <div class="flex items-center gap-3">
+                  <h1 class="name text-4xl font-extrabold text-coffee-900 dark:text-white">Loading...</h1>
+                  <span class="product-badge hidden text-xs font-bold bg-coffee-600 text-white px-3 py-1 rounded-full"></span>
+                </div>
+                
+                <div class="rate text-yellow-500 text-sm">
+                </div>
+                
+                <p class="stock-info text-sm font-semibold"></p>
+                
+                <div class="price text-3xl font-bold text-coffee-600 dark:text-coffee-400">
+                </div>
+                
+                <div class="description text-gray-600 dark:text-gray-300 leading-relaxed">
+                </div>
+
+                <div class="details-buttons flex flex-col sm:flex-row gap-4 pt-6">
+                    <button class="add-to-cart-btn flex-1 bg-coffee-800 text-white py-4 rounded-xl font-bold hover:bg-coffee-900 transition flex items-center justify-center gap-2 shadow-lg">
+                        <i class="fa-solid fa-cart-shopping"></i> Add to Cart
+                    </button>
+                    <button class="add-to-wishlist flex-1 border-2 border-coffee-600 text-coffee-600 dark:text-coffee-400 dark:border-coffee-400 py-4 rounded-xl font-bold hover:bg-coffee-50 dark:hover:bg-zinc-700 transition flex items-center justify-center gap-2">
+                        <i class="fa-regular fa-heart"></i> Wishlist
+                    </button>
+                    <button id="share-product-btn" class="border-2 border-gray-300 dark:border-zinc-600 text-gray-500 dark:text-gray-400 py-4 px-4 rounded-xl font-bold hover:bg-gray-50 dark:hover:bg-zinc-700 transition flex items-center justify-center gap-2" title="Share this product">
+                        <i class="fa-solid fa-share-nodes"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="similar-products mt-16">
+            <h1 class="text-2xl font-bold mb-8 text-coffee-900 dark:text-white border-l-4 border-coffee-600 pl-4">Similar Products</h1>
+            <div class="simImages grid grid-cols-2 md:grid-cols-4 gap-6">
+            </div>
+        </div>
+    </div>
+    </main>
+
+    <div id="toast-container" class="fixed top-4 right-4 z-[100] flex flex-col gap-3"></div>
+    <button id="back-to-top" class="fixed bottom-6 right-6 w-12 h-12 bg-coffee-600 text-white rounded-full shadow-lg hover:bg-coffee-700 transition-all duration-300 flex items-center justify-center opacity-0 pointer-events-none z-50" aria-label="Back to top">
+      <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <footer id="footer-placeholder"></footer>
+    <script src="assets/js/storage.js"></script>
+    <script src="assets/js/auth.js"></script>
+    <script src="assets/js/common.js"></script>
+    <script src="assets/js/utils.js"></script>
+    <script src="assets/js/components.js"></script>
+    <script src="assets/js/product-details.js"></script>
+</body>
+</html>

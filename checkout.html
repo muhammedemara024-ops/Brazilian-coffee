@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - Brazilian Coffee | Premium Artisanal Coffee</title>
+    <meta name="description" content="Complete your order. Secure checkout for premium artisanal Brazilian coffee.">
+    <meta name="keywords" content="checkout, Brazilian coffee, order, coffee delivery, secure payment">
+    <meta property="og:title" content="Checkout - Brazilian Coffee">
+    <meta property="og:description" content="Complete your order. Secure checkout for premium artisanal Brazilian coffee.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://braziliancoffee.com/checkout.html">
+    <meta property="og:image" content="https://braziliancoffee.com/assets/images/coffee_image.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://braziliancoffee.com/checkout.html">
+    <meta name="robots" content="index, follow">
+    <link rel="icon" type="image/png" href="assets/images/coffee_image.png">
+    <link rel="apple-touch-icon" href="assets/images/coffee_image.png">
+    <link rel="manifest" href="manifest.json">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="assets/js/tailwind-config.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <style>
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border-width: 0;
+        }
+        .focus:not-sr-only {
+            position: static;
+            width: auto;
+            height: auto;
+            padding: inherit;
+            margin: inherit;
+            overflow: visible;
+            clip: auto;
+            white-space: normal;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-coffee-900 font-sans">
+    <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 bg-coffee-600 text-white px-4 py-2 rounded z-[100]">Skip to main content</a>
+    <div id="navbar-placeholder"></div>
+    <main id="main-content">
+    <div class="container mx-auto px-6 py-12">
+        <div class="flex flex-col lg:flex-row gap-8">
+            <div class="lg:w-2/3 space-y-6">
+                <div class="bg-white rounded-xl shadow-sm border border-gray-100 p-6">
+                    <div class="flex justify-between items-center mb-6 border-b border-gray-100 pb-4">
+                        <h2 class="text-xl font-bold text-coffee-800">Order Summary</h2>
+                        <span class="text-gray-500 text-sm font-medium" id="item-count">0 items</span>
+                    </div>
+                    <div class="space-y-4" id="checkout-cart-items">
+                    </div>
+                </div>
+                 <div class="bg-white rounded-xl shadow-sm border border-gray-100 p-6">
+                    <h3 class="text-lg font-bold text-coffee-800 mb-4">Discount Code</h3>
+                    <div class="flex gap-2">
+                        <input type="text" id="discount-code" placeholder="Enter code" class="flex-1 px-4 py-2 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-coffee-500">
+                        <button id="apply-discount" class="bg-coffee-600 text-white px-6 py-2 rounded-lg font-semibold hover:bg-coffee-700 transition">Apply</button>
+                    </div>
+                    <div id="discount-message" class="mt-2 hidden text-sm"></div>
+                </div>
+            </div>
+            <div class="lg:w-1/3 space-y-6">
+                <div class="bg-white rounded-xl shadow-sm border border-gray-100 p-6">
+                    <div class="flex justify-between items-center mb-4">
+                        <h3 class="font-bold text-coffee-800 flex items-center gap-2">
+                            <i class="fas fa-map-marker-alt text-coffee-500"></i> Shipping
+                        </h3>
+                        <button id="edit-address" class="text-sm text-coffee-600 hover:text-coffee-800 underline" aria-label="Edit shipping address">Edit</button>
+                    </div>
+                    <div id="address-display" class="text-sm text-gray-600 space-y-1">
+                        <p class="font-bold text-gray-800" id="display-name">Mahmoud Mohamed</p>
+                        <p id="display-address">45 El Corniche Street, Sidi Gaber</p>
+                        <p><span id="display-city">Alexandria</span>, 21599</p>
+                        <p id="display-country">Egypt</p>
+                    </div>
+                    <form id="address-form" class="hidden space-y-3 mt-4">
+                        <div class="grid grid-cols-2 gap-3">
+                            <input type="text" id="full-name" placeholder="Full Name" class="w-full px-3 py-2 border rounded focus:ring-2 focus:ring-coffee-500 outline-none" required>
+                             <input type="text" id="phone" placeholder="Phone" class="w-full px-3 py-2 border rounded focus:ring-2 focus:ring-coffee-500 outline-none" required>
+                        </div>
+                         <input type="text" id="address" placeholder="Street Address" class="w-full px-3 py-2 border rounded focus:ring-2 focus:ring-coffee-500 outline-none" required>
+                        <div class="grid grid-cols-2 gap-3">
+                             <select id="city" class="w-full px-3 py-2 border rounded focus:ring-2 focus:ring-coffee-500 outline-none" required>
+                                <option value="">City</option>
+                                <option value="Cairo">Cairo</option>
+                                <option value="Alexandria">Alexandria</option>
+                            </select>
+                            <input type="text" id="postal" placeholder="Postal" class="w-full px-3 py-2 border rounded focus:ring-2 focus:ring-coffee-500 outline-none" required>
+                        </div>
+                        <button type="submit" class="w-full bg-coffee-600 text-white py-2 rounded hover:bg-coffee-700 transition">Save Address</button>
+                    </form>
+                </div>
+                <div class="bg-white rounded-xl shadow-sm border border-gray-100 p-6">
+                     <h3 class="font-bold text-coffee-800 mb-4 flex items-center gap-2">
+                        <i class="fas fa-credit-card text-coffee-500"></i> Payment
+                    </h3>
+                    <div class="space-y-3">
+                        <label class="flex items-center gap-3 p-3 border rounded-lg cursor-pointer hover:bg-gray-50 transition peer-checked:border-coffee-500 peer-checked:bg-coffee-50">
+                            <input type="radio" name="payment" value="card" checked class="text-coffee-600 focus:ring-coffee-500">
+                            <span class="font-medium">Credit/Debit Card</span>
+                        </label>
+                        <div id="card-details" class="p-3 bg-gray-50 rounded-lg space-y-3 text-sm">
+                            <input type="text" id="card-number" placeholder="Card Number" class="w-full px-3 py-2 border rounded focus:outline-none focus:border-coffee-500">
+                             <input type="text" id="card-name" placeholder="Cardholder Name" class="w-full px-3 py-2 border rounded focus:outline-none focus:border-coffee-500">
+                             <div class="flex gap-3">
+                                <input type="text" id="card-expiry" placeholder="MM/YY" class="w-1/2 px-3 py-2 border rounded focus:outline-none focus:border-coffee-500">
+                                <input type="text" id="card-cvv" placeholder="CVV" class="w-1/2 px-3 py-2 border rounded focus:outline-none focus:border-coffee-500">
+                             </div>
+                        </div>
+                        <label class="flex items-center gap-3 p-3 border rounded-lg cursor-pointer hover:bg-gray-50 transition">
+                            <input type="radio" name="payment" value="paypal" class="text-coffee-600 focus:ring-coffee-500">
+                            <span class="font-medium">PayPal</span>
+                        </label>
+
+                        <label class="flex items-center gap-3 p-3 border rounded-lg cursor-pointer hover:bg-gray-50 transition">
+                            <input type="radio" name="payment" value="cash" class="text-coffee-600 focus:ring-coffee-500">
+                            <span class="font-medium">Cash on Delivery</span>
+                        </label>
+                    </div>
+                </div>
+                <div class="bg-white rounded-xl shadow-lg border border-gray-100 p-6">
+                    <div class="flex justify-between mb-2 text-gray-600">
+                        <span>Subtotal</span>
+                        <span id="summary-subtotal">$0.00</span>
+                    </div>
+                     <div class="flex justify-between mb-2 text-gray-600">
+                        <span>Shipping</span>
+                        <span id="summary-shipping" class="text-green-600 font-bold">FREE</span>
+                    </div>
+                     <div id="discount-row" class="flex justify-between mb-2 text-green-600 hidden">
+                        <span>Discount <span id="applied-code" class="text-xs bg-green-100 px-2 py-0.5 rounded ml-1"></span></span>
+                        <span id="discount-amount">-$0.00</span>
+                    </div>
+                    <hr class="my-4 border-gray-100">
+                     <div class="flex justify-between mb-6 text-xl font-bold text-coffee-900">
+                        <span>Total</span>
+                        <span id="summary-total">$0.00</span>
+                    </div>
+                    
+                    <button id="place-order-btn" class="w-full bg-coffee-800 text-white py-4 rounded-xl font-bold hover:bg-coffee-900 transition shadow-lg transform active:scale-[0.98] transition-all">
+                        Place Order
+                    </button>
+                    <div class="text-center mt-3 text-xs text-gray-400">
+                        <i class="fas fa-shield-alt"></i> 100% Secure Transaction
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    </main>
+    <footer id="footer-placeholder"></footer>
+
+    <div id="toast-container" class="fixed top-4 right-4 z-[100] flex flex-col gap-3"></div>
+    <button id="back-to-top" class="fixed bottom-6 right-6 w-12 h-12 bg-coffee-600 text-white rounded-full shadow-lg hover:bg-coffee-700 transition-all duration-300 flex items-center justify-center opacity-0 pointer-events-none z-50" aria-label="Back to top">
+      <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="assets/js/storage.js"></script>
+    <script src="assets/js/auth.js"></script>
+    <script src="assets/js/common.js"></script>
+    <script src="assets/js/utils.js"></script>
+    <script src="assets/js/payment.js"></script>
+    <script src="assets/js/components.js"></script>
+    <script src="assets/js/checkout.js"></script>
+</body>
+</html>

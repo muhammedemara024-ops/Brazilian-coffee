@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Brazilian Coffee | Premium Artisanal Coffee</title>
+    <meta name="description" content="Learn about Brazilian Coffee's story, craftsmanship, and commitment to ethically sourced, premium artisanal coffee.">
+    <meta name="keywords" content="about Brazilian Coffee, coffee story, artisanal coffee, ethically sourced, coffee craftsmanship">
+    <meta property="og:title" content="About Us - Brazilian Coffee">
+    <meta property="og:description" content="Learn about Brazilian Coffee's story, craftsmanship, and commitment to ethically sourced coffee.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://braziliancoffee.com/about.html">
+    <meta property="og:image" content="https://braziliancoffee.com/assets/images/coffee_image.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://braziliancoffee.com/about.html">
+    <meta name="robots" content="index, follow">
+    <link rel="icon" type="image/png" href="assets/images/coffee_image.png">
+    <link rel="apple-touch-icon" href="assets/images/coffee_image.png">
+    <link rel="manifest" href="manifest.json">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="assets/js/tailwind-config.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        .about-hero {
+            background-image: url('assets/images/daria-yakovleva-coffee-2151200_1920.jpg');
+        }
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border-width: 0;
+        }
+        .focus:not-sr-only {
+            position: static;
+            width: auto;
+            height: auto;
+            padding: inherit;
+            margin: inherit;
+            overflow: visible;
+            clip: auto;
+            white-space: normal;
+        }
+    </style>
+</head>
+<body class="bg-cream text-coffee-800 dark:bg-zinc-900 dark:text-gray-100 transition-colors duration-300 font-sans">
+    <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 bg-coffee-600 text-white px-4 py-2 rounded z-[100]">Skip to main content</a>
+  <div id="navbar-placeholder"></div>
+  <main id="main-content">
+    <div class="fixed top-0 right-0 h-full w-80 bg-white dark:bg-zinc-800 shadow-2xl transform translate-x-full transition-transform duration-300 z-[60]" id="mini-cart">
+        <div class="flex justify-between items-center p-4 border-b dark:border-zinc-700">
+            <strong class="text-lg">Your cart</strong>
+            <button class="text-gray-500 hover:text-red-500" id="close-mini">✕</button>
+        </div>
+        <div class="p-4 overflow-y-auto h-[calc(100%-140px)]" id="mini-cart-body">
+            <p class="text-center text-gray-500 empty">Your cart is empty.</p>
+        </div>
+        <div class="absolute bottom-0 w-full p-4 border-t dark:border-zinc-700 bg-white dark:bg-zinc-800">
+             <button id="clear-cart" class="w-full mb-2 border border-red-500 text-red-500 py-2 rounded hover:bg-red-50 dark:hover:bg-red-900/20 transition" aria-label="Clear all items from cart">Clear cart</button>
+            <button id="checkout" class="w-full bg-coffee-700 text-white py-2 rounded hover:bg-coffee-800 transition">Checkout</button>
+        </div>
+    </div>
+    <div class="relative bg-cover bg-center py-24 px-4 about-hero">
+        <div class="absolute inset-0 bg-black/70"></div>
+        <div class="container mx-auto relative z-10 text-center">
+             <h5 class="text-coffee-300 font-bold uppercase tracking-wider mb-2">About us</h5>
+            <h2 class="text-4xl md:text-5xl font-extrabold text-white mb-6">The Art of Brewing Moments.</h2>
+            <p class="text-lg text-gray-200 mb-6 leading-relaxed max-w-3xl mx-auto">
+                Every great cup of coffee begins with a story. At Brazilian Coffee, ours started with a simple belief: that coffee is more than just a drink—it is a silent introduction, a morning ritual, and a powerful expression of comfort.
+                <br><br>
+                Founded in 2026, Brazilian Coffee was born out of a passion for the art of traditional roasting blended with a modern spirit. We felt the world didn't need more generic coffee, it needed more soul. We set out to create blends that capture emotions in a cup.
+            </p>
+        </div>
+    </div>
+    <div class="bg-coffee-50 dark:bg-zinc-800/50 py-20">
+        <div class="container mx-auto px-6 flex flex-col-reverse md:flex-row items-center gap-12">
+            <div class="md:w-1/2">
+                <img src="assets/images/organic-coffee-beans-still-life.jpg" alt="Craftsmanship - Meticulously roasted coffee beans" loading="lazy" decoding="async" class="rounded-2xl shadow-xl w-full object-cover h-[500px]">
+            </div>
+             <div class="md:w-1/2">
+                <h5 class="text-coffee-600 dark:text-coffee-400 font-bold uppercase tracking-wider mb-2">The Craftsmanship</h5>
+                <h2 class="text-3xl md:text-4xl font-bold text-coffee-900 dark:text-white mb-6">Meticulously Roasted.</h2>
+                <p class="text-gray-600 dark:text-gray-300 mb-4 leading-relaxed">
+                    We don’t believe in mass production. We believe in the "roast master"—the artistry of balancing heat, time, and bean origin to create a symphony of flavor.
+                </p>
+                <p class="text-gray-600 dark:text-gray-300 mb-6 leading-relaxed">
+                    Each of our blends is meticulously developed to ensure a complex profile. From the first bright spark of acidity to the deep, lingering warmth of chocolate or caramel, our coffees are designed to awaken your senses.
+                </p>
+                <button id="discover-process" class="border-2 border-coffee-600 text-coffee-600 dark:text-coffee-400 dark:border-coffee-400 px-8 py-3 rounded-full hover:bg-coffee-600 hover:text-white transition font-bold">Discover our Process</button>
+            </div>
+        </div>
+    </div>
+    <div class="container mx-auto px-6 py-20 flex flex-col md:flex-row items-center gap-12">
+        <div class="md:w-1/2">
+            <h2 class="text-3xl md:text-4xl font-bold text-coffee-900 dark:text-white mb-6">Our Promise to You</h2>
+            <p class="text-lg text-gray-600 dark:text-gray-300 mb-6">
+                When you choose Brazilian Coffee, you aren't just buying a bag of beans; you are investing in quality and integrity:
+            </p>
+            <ul class="space-y-4 mb-8">
+                <li class="flex items-start gap-3">
+                    <i class="fas fa-check-circle text-coffee-600 mt-1"></i>
+                    <div>
+                        <strong class="text-coffee-800 dark:text-gray-200">Premium Grading:</strong> <span class="text-gray-600 dark:text-gray-400">We use only top-tier Arabica beans to ensure superior flavor.</span>
+                    </div>
+                </li>
+                <li class="flex items-start gap-3">
+                    <i class="fas fa-check-circle text-coffee-600 mt-1"></i>
+                    <div>
+                        <strong class="text-coffee-800 dark:text-gray-200">Artisanal Small Batches:</strong> <span class="text-gray-600 dark:text-gray-400">Roasted in small quantities to guarantee freshness.</span>
+                    </div>
+                </li>
+                <li class="flex items-start gap-3">
+                    <i class="fas fa-check-circle text-coffee-600 mt-1"></i>
+                    <div>
+                         <strong class="text-coffee-800 dark:text-gray-200">Ethical Sourcing:</strong> <span class="text-gray-600 dark:text-gray-400">committed to fair trade and sustainable farming practices.</span>
+                    </div>
+                </li>
+            </ul>
+        </div>
+        <div class="md:w-1/2 relative">
+             <div class="absolute -top-4 -left-4 w-24 h-24 bg-coffee-200 rounded-full opacity-50 z-0"></div>
+             <div class="absolute -bottom-4 -right-4 w-32 h-32 bg-coffee-300 rounded-full opacity-50 z-0"></div>
+            <img src="assets/images/products/cup-cappuccino-with-heart-it-table.jpg" alt="Promise" class="relative z-10 rounded-2xl shadow-xl w-full object-cover">
+        </div>
+    </div>
+     <div class="bg-coffee-900 text-white py-20 relative overflow-hidden">
+        <div class="absolute inset-0 bg-black/20"></div>
+        <div class="container mx-auto px-6 relative z-10 flex flex-col md:flex-row gap-12 items-center">
+             <div class="md:w-1/2">
+                <img src="assets/images/products/closeup-shot-cup-cappuccino-with-beautiful-coffee-art.jpg" alt="Our Vision - Capturing emotions in a cup" loading="lazy" decoding="async" class="rounded-xl shadow-2xl transform md:rotate-2 hover:rotate-0 transition duration-500 border-4 border-coffee-700">
+            </div>
+            <div class="md:w-1/2">
+                <h5 class="text-coffee-300 font-bold uppercase tracking-wider mb-2">Why We Do It</h5>
+                <h3 class="text-2xl font-bold mb-4">Our Purpose</h3>
+                <p class="text-gray-300 mb-8 leading-relaxed">
+                    We believe that a great coffee is an invisible hug. We do what we do because we want to give you the energy to conquer your day and the moment of peace you deserve.
+                </p>
+                <h3 class="text-2xl font-bold mb-4">Our Vision</h3>
+                <p class="text-gray-300 mb-8 leading-relaxed">
+                    For too long, specialty coffee has felt out of reach. We started this journey to break those barriers. We prove that you don’t have to compromise on quality for affordability. Our mission is to make premium coffee a daily reality for everyone.
+                </p>
+                <a href="products.html" class="inline-block bg-white text-coffee-900 font-bold px-8 py-3 rounded-full hover:bg-gray-100 transition shadow-lg">Explore Collection</a>
+            </div>
+        </div>
+    </div>
+    <div class="container mx-auto px-6 py-12">
+        <div class="flex flex-wrap justify-center gap-8">
+            <a href="https://facebook.com/braziliancoffee" target="_blank" rel="noopener noreferrer" class="flex flex-col items-center gap-2 text-gray-500 hover:text-coffee-600 transition group" aria-label="Visit our Facebook page">
+                <div class="w-12 h-12 rounded-full bg-gray-100 dark:bg-zinc-800 flex items-center justify-center group-hover:bg-coffee-100 transition">
+                    <i class="fa-brands fa-facebook-f text-xl"></i>
+                </div>
+                <span class="text-sm font-medium">Facebook</span>
+            </a>
+            <a href="https://twitter.com/braziliancoffee" target="_blank" rel="noopener noreferrer" class="flex flex-col items-center gap-2 text-gray-500 hover:text-coffee-600 transition group" aria-label="Visit our Twitter page">
+                 <div class="w-12 h-12 rounded-full bg-gray-100 dark:bg-zinc-800 flex items-center justify-center group-hover:bg-coffee-100 transition">
+                    <i class="fa-brands fa-twitter text-xl"></i>
+                </div>
+                <span class="text-sm font-medium">Twitter</span>
+            </a>
+             <a href="https://instagram.com/braziliancoffee" target="_blank" rel="noopener noreferrer" class="flex flex-col items-center gap-2 text-gray-500 hover:text-coffee-600 transition group" aria-label="Visit our Instagram page">
+                 <div class="w-12 h-12 rounded-full bg-gray-100 dark:bg-zinc-800 flex items-center justify-center group-hover:bg-coffee-100 transition">
+                    <i class="fa-brands fa-instagram text-xl"></i>
+                </div>
+                <span class="text-sm font-medium">Instagram</span>
+            </a>
+        </div>
+    </div>
+  </main>
+  <footer id="footer-placeholder"></footer>
+    <div id="toast-container" class="fixed top-4 right-4 z-[100] flex flex-col gap-3"></div>
+    <button id="back-to-top" class="fixed bottom-6 right-6 w-12 h-12 bg-coffee-600 text-white rounded-full shadow-lg hover:bg-coffee-700 transition-all duration-300 flex items-center justify-center opacity-0 pointer-events-none z-50" aria-label="Back to top">
+      <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="assets/js/storage.js"></script>
+    <script src="assets/js/auth.js"></script>
+    <script src="assets/js/common.js"></script>
+    <script src="assets/js/utils.js"></script>
+    <script src="assets/js/components.js"></script>
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const discoverBtn = document.getElementById("discover-process");
+        if (discoverBtn) {
+          discoverBtn.addEventListener("click", () => {
+            const target = document.querySelector(".bg-coffee-900");
+            if (target) target.scrollIntoView({ behavior: "smooth" });
+          });
+        }
+      });
+    </script>
+</body>
+</html>
